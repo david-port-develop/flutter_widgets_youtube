@@ -1,0 +1,22 @@
+{
+    "sourceFile": "main.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1761644383114,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761644488100,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,20 +0,0 @@\n-import 'package:flutter/material.dart';\n-import 'package:flutter_widgets_airbnb/youtube_music_scaffold.dart';\n-\n-void main() {\n-  runApp(const YoutubeMusicApp());\n-}\n-\n-class YoutubeMusicApp extends StatelessWidget {\n-  const YoutubeMusicApp({super.key});\n-\n-  @override\n-  Widget build(BuildContext context) {\n-    return MaterialApp(\n-      title: 'Flutter YouTube Music Mock',\n-      debugShowCheckedModeBanner: false,\n-      theme: ThemeData.dark().copyWith(scaffoldBackgroundColor: Colors.black),\n-      home: const YoutubeMusicScaffold(),\n-    );\n-  }\n-}\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1761644383113,
+            "name": "Commit-0",
+            "content": "import 'package:flutter/material.dart';\nimport 'package:flutter_widgets_airbnb/youtube_music_scaffold.dart';\n\nvoid main() {\n  runApp(const YoutubeMusicApp());\n}\n\nclass YoutubeMusicApp extends StatelessWidget {\n  const YoutubeMusicApp({super.key});\n\n  @override\n  Widget build(BuildContext context) {\n    return MaterialApp(\n      title: 'Flutter YouTube Music Mock',\n      debugShowCheckedModeBanner: false,\n      theme: ThemeData.dark().copyWith(scaffoldBackgroundColor: Colors.black),\n      home: const YoutubeMusicScaffold(),\n    );\n  }\n}\n"
+        }
+    ]
+}

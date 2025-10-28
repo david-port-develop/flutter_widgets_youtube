@@ -1,0 +1,18 @@
+{
+    "sourceFile": "lib/content_carousel.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1761643804379,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1761643804379,
+            "name": "Commit-0",
+            "content": "import 'package:flutter/material.dart';\n\n/// Un widget reutilizable que muestra una fila horizontal de contenido,\n/// como álbumes o listas de reproducción.\nclass ContentCarousel extends StatelessWidget {\n  final String title;\n\n  const ContentCarousel({\n    super.key,\n    required this.title,\n  });\n\n  @override\n  Widget build(BuildContext context) {\n    return Column(\n      crossAxisAlignment: CrossAxisAlignment.start,\n      children: [\n        Text(\n          title,\n          style: const TextStyle(\n            color: Colors.white,\n            fontSize: 22,\n            fontWeight: FontWeight.bold,\n          ),\n        ),\n        const SizedBox(height: 16),\n        SizedBox(\n          height: 200, // Altura del carrusel\n          child: ListView.builder(\n            scrollDirection: Axis.horizontal,\n            itemCount: 10, // Número de elementos de ejemplo\n            itemBuilder: (context, index) {\n              return _CarouselItem(title: title, index: index);\n            },\n          ),\n        ),\n      ],\n    );\n  }\n}\n\n/// Representa una tarjeta individual dentro del carrusel.\nclass _CarouselItem extends StatelessWidget {\n  final String title;\n  final int index;\n  const _CarouselItem({required this.title, required this.index});\n\n  @override\n  Widget build(BuildContext context) {\n    return Container(\n      width: 160,\n      margin: const EdgeInsets.only(right: 16),\n      child: Column(\n        crossAxisAlignment: CrossAxisAlignment.start,\n        children: [\n          // Imagen del álbum/playlist\n          Container(\n            height: 150,\n            width: 150,\n            decoration: BoxDecoration(\n              color: Colors.grey[850],\n              borderRadius: BorderRadius.circular(8),\n              // Usamos un ID único para obtener imágenes diferentes\n              image: DecorationImage(\n                image: NetworkImage('https://picsum.photos/seed/${title}_$index/200'),\n                fit: BoxFit.cover,\n              ),\n            ),\n          ),\n          const SizedBox(height: 8),\n          // Título y subtítulo\n          const Text('Título del Álbum', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w600), maxLines: 1, overflow: TextOverflow.ellipsis),\n          const Text('Artista', style: TextStyle(color: Colors.white54), maxLines: 1, overflow: TextOverflow.ellipsis),\n        ],\n      ),\n    );\n  }\n}"
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "sourceFile": "youtube_music_scaffold.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1761644402507,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761644491822,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -29,36 +29,4 @@\n       ),\n     );\n   }\n }\n-import 'package:flutter/material.dart';\n-import 'package:flutter_widgets_airbnb/bottom_player_bar.dart';\n-import 'package:flutter_widgets_airbnb/left_nav_rail.dart';\n-import 'package:flutter_widgets_airbnb/main_content_area.dart';\n-\n-/// El widget principal que construye el esqueleto de la aplicación,\n-/// imitando la disposición de la web de YouTube Music.\n-class YoutubeMusicScaffold extends StatelessWidget {\n-  const YoutubeMusicScaffold({super.key});\n-\n-  @override\n-  Widget build(BuildContext context) {\n-    return Scaffold(\n-      body: Column(\n-        children: [\n-          Expanded(\n-            child: Row(\n-              children: [\n-                // 1. Barra de navegación a la izquierda\n-                const LeftNavRail(),\n-                // 2. Área de contenido principal (expandida para llenar el espacio)\n-                const Expanded(child: MainContentArea()),\n-              ],\n-            ),\n-          ),\n-          // 3. Barra de reproducción en la parte inferior\n-          const BottomPlayerBar(),\n-        ],\n-      ),\n-    );\n-  }\n-}\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1761644402507,
+            "name": "Commit-0",
+            "content": "import 'package:flutter/material.dart';\nimport 'package:flutter_widgets_airbnb/bottom_player_bar.dart';\nimport 'package:flutter_widgets_airbnb/left_nav_rail.dart';\nimport 'package:flutter_widgets_airbnb/main_content_area.dart';\n\n/// El widget principal que construye el esqueleto de la aplicación,\n/// imitando la disposición de la web de YouTube Music.\nclass YoutubeMusicScaffold extends StatelessWidget {\n  const YoutubeMusicScaffold({super.key});\n\n  @override\n  Widget build(BuildContext context) {\n    return Scaffold(\n      body: Column(\n        children: [\n          Expanded(\n            child: Row(\n              children: [\n                // 1. Barra de navegación a la izquierda\n                const LeftNavRail(),\n                // 2. Área de contenido principal (expandida para llenar el espacio)\n                const Expanded(child: MainContentArea()),\n              ],\n            ),\n          ),\n          // 3. Barra de reproducción en la parte inferior\n          const BottomPlayerBar(),\n        ],\n      ),\n    );\n  }\n}\nimport 'package:flutter/material.dart';\nimport 'package:flutter_widgets_airbnb/bottom_player_bar.dart';\nimport 'package:flutter_widgets_airbnb/left_nav_rail.dart';\nimport 'package:flutter_widgets_airbnb/main_content_area.dart';\n\n/// El widget principal que construye el esqueleto de la aplicación,\n/// imitando la disposición de la web de YouTube Music.\nclass YoutubeMusicScaffold extends StatelessWidget {\n  const YoutubeMusicScaffold({super.key});\n\n  @override\n  Widget build(BuildContext context) {\n    return Scaffold(\n      body: Column(\n        children: [\n          Expanded(\n            child: Row(\n              children: [\n                // 1. Barra de navegación a la izquierda\n                const LeftNavRail(),\n                // 2. Área de contenido principal (expandida para llenar el espacio)\n                const Expanded(child: MainContentArea()),\n              ],\n            ),\n          ),\n          // 3. Barra de reproducción en la parte inferior\n          const BottomPlayerBar(),\n        ],\n      ),\n    );\n  }\n}"
+        }
+    ]
+}

@@ -1,0 +1,38 @@
+{
+    "sourceFile": ".vscode/launch.json",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 5,
+            "patches": [
+                {
+                    "date": 1761648077420,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761648352384,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -21,7 +21,13 @@\n             \"name\": \"flutter_widgets_airbnb (release mode)\",\n             \"request\": \"launch\",\n             \"type\": \"dart\",\n             \"flutterMode\": \"release\"\n+        },\n+        {\n+            \"name\": \"Launch on Physical Device\",\n+            \"request\": \"launch\",\n+            \"type\": \"dart\",\n+            \"deviceId\": \"YOUR_DEVICE_ID\" // Reemplaza esto con el ID de tu dispositivo\n         }\n     ]\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761648380452,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -26,8 +26,8 @@\n         {\n             \"name\": \"Launch on Physical Device\",\n             \"request\": \"launch\",\n             \"type\": \"dart\",\n-            \"deviceId\": \"YOUR_DEVICE_ID\" // Reemplaza esto con el ID de tu dispositivo\n+            \"deviceId\": \"7xo7g695k7v4w885\" // Reemplaza esto con el ID de tu dispositivo\n         }\n     ]\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761648793294,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -26,8 +26,8 @@\n         {\n             \"name\": \"Launch on Physical Device\",\n             \"request\": \"launch\",\n             \"type\": \"dart\",\n-            \"deviceId\": \"7xo7g695k7v4w885\" // Reemplaza esto con el ID de tu dispositivo\n+            \"deviceId\": \"YOUR_DEVICE_ID\" // Reemplaza esto con el ID de tu dispositivo\n         }\n     ]\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761648800191,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -26,8 +26,8 @@\n         {\n             \"name\": \"Launch on Physical Device\",\n             \"request\": \"launch\",\n             \"type\": \"dart\",\n-            \"deviceId\": \"YOUR_DEVICE_ID\" // Reemplaza esto con el ID de tu dispositivo\n+            \"deviceId\": \"24117RN76E\" // Reemplaza esto con el ID de tu dispositivo\n         }\n     ]\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1761648855824,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -26,8 +26,8 @@\n         {\n             \"name\": \"Launch on Physical Device\",\n             \"request\": \"launch\",\n             \"type\": \"dart\",\n-            \"deviceId\": \"24117RN76E\" // Reemplaza esto con el ID de tu dispositivo\n+            \"deviceId\": \"7xo7g695k7v4w885\" // Reemplaza esto con el ID de tu dispositivo\n         }\n     ]\n }\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1761648077420,
+            "name": "Commit-0",
+            "content": "{\n    // Use IntelliSense to learn about possible attributes.\n    // Hover to view descriptions of existing attributes.\n    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387\n    \"version\": \"0.2.0\",\n    \"configurations\": [\n    \n    \n        {\n            \"name\": \"flutter_widgets_airbnb\",\n            \"request\": \"launch\",\n            \"type\": \"dart\"\n        },\n        {\n            \"name\": \"flutter_widgets_airbnb (profile mode)\",\n            \"request\": \"launch\",\n            \"type\": \"dart\",\n            \"flutterMode\": \"profile\"\n        },\n        {\n            \"name\": \"flutter_widgets_airbnb (release mode)\",\n            \"request\": \"launch\",\n            \"type\": \"dart\",\n            \"flutterMode\": \"release\"\n        }\n    ]\n}"
+        }
+    ]
+}

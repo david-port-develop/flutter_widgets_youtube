@@ -1,0 +1,22 @@
+{
+    "sourceFile": "lib/accommodation.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1761593766915,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761594047796,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,4 +10,14 @@\n     required this.price,\n     required this.rating,\n   });\n }\n+\n+class AccommodationSection {\n+  final String title;\n+  final List<Accommodation> items;\n+\n+  AccommodationSection({\n+    required this.title,\n+    required this.items,\n+  });\n+}\n"
+                }
+            ],
+            "date": 1761593766915,
+            "name": "Commit-0",
+            "content": "class Accommodation {\n  final String image;\n  final String title;\n  final String price;\n  final double rating;\n\n  Accommodation({\n    required this.image,\n    required this.title,\n    required this.price,\n    required this.rating,\n  });\n}"
+        }
+    ]
+}

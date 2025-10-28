@@ -1,0 +1,22 @@
+{
+    "sourceFile": "lib/youtube_music_scaffold.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1761643767916,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1761644089195,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,8 +1,8 @@\n import 'package:flutter/material.dart';\n-import 'package:flutter_widgets_airbnb/widgets/bottom_player_bar.dart';\n-import 'package:flutter_widgets_airbnb/widgets/left_nav_rail.dart';\n-import 'package:flutter_widgets_airbnb/widgets/main_content_area.dart';\n+import 'package:flutter_widgets_airbnb/bottom_player_bar.dart';\n+import 'package:flutter_widgets_airbnb/left_nav_rail.dart';\n+import 'package:flutter_widgets_airbnb/main_content_area.dart';\n \n /// El widget principal que construye el esqueleto de la aplicación,\n /// imitando la disposición de la web de YouTube Music.\n class YoutubeMusicScaffold extends StatelessWidget {\n"
+                }
+            ],
+            "date": 1761643767916,
+            "name": "Commit-0",
+            "content": "import 'package:flutter/material.dart';\nimport 'package:flutter_widgets_airbnb/widgets/bottom_player_bar.dart';\nimport 'package:flutter_widgets_airbnb/widgets/left_nav_rail.dart';\nimport 'package:flutter_widgets_airbnb/widgets/main_content_area.dart';\n\n/// El widget principal que construye el esqueleto de la aplicación,\n/// imitando la disposición de la web de YouTube Music.\nclass YoutubeMusicScaffold extends StatelessWidget {\n  const YoutubeMusicScaffold({super.key});\n\n  @override\n  Widget build(BuildContext context) {\n    return Scaffold(\n      backgroundColor: Colors.black,\n      body: Column(\n        children: [\n          Expanded(\n            child: Row(\n              children: [\n                // 1. Barra de Navegación Izquierda\n                const LeftNavRail(),\n\n                // 2. Área de Contenido Principal (ocupa el resto del espacio)\n                const Expanded(child: MainContentArea()),\n              ],\n            ),\n          ),\n          // 3. Barra de Reproducción Inferior\n          const BottomPlayerBar(),\n        ],\n      ),\n    );\n  }\n}\n"
+        }
+    ]
+}
